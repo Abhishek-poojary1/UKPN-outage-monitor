@@ -1,0 +1,24 @@
+{
+  "workbook_path": "data/SAMPLE_SiteInfo_Workbook.xlsx",
+  "site_sheet_name": "Siteinfo",
+  "header_row": null,
+  "postcode_column": "Site_Postcode",
+  "site_id_column": "Site ID",
+  "backup_dir": "data/backups",
+  "log_dir": "logs",
+  "log_level": "INFO",
+  "monitoring_interval_seconds": 900,
+  "ukpn_api": {
+    "base_url": "https://ukpowernetworks.opendatasoft.com/api/explore/v2.1/catalog/datasets/ukpn-live-faults/records",
+    "page_limit": 100,
+    "timeout_seconds": 20,
+    "retry_count": 3,
+    "retry_backoff_seconds": 2.0
+  },
+  "sheets": {
+    "outages_sheet": "UKPN Outages",
+    "history_sheet": "Outage History",
+    "monitoring_log_sheet": "Monitoring Log"
+  },
+  "lock_file": "data/ukpn_monitor.lock"
+}

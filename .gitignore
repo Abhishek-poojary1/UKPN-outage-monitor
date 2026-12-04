@@ -1,0 +1,16 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Logs, locks, and backups
+logs/*.log
+data/*.lock
+data/backups/*.xlsx
+
+# OS
+.DS_Store
+Thumbs.db
+~$*.xlsx
